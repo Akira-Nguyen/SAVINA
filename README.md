@@ -134,9 +134,9 @@ Savina không chỉ là cuốn sổ ghi chép — mà là cuốn sổ **hỗ tr�
 
 ---
 
-## 💬 Góp ý
+### Góp ý & Báo lỗi
+Savina vẫn đang lớn lên mỗi ngày. Nếu gặp chỗ nào chưa ổn hoặc có ý tưởng mới, bạn hãy [gửi email qua Gmail cho mình](https://google.com) (hoặc copy địa chỉ: `email-cua-ban@gmail.com`).
 
-Savina vẫn đang lớn lên. Nếu có chỗ nào chưa ổn, [gửi email cho mình](mailto:akiranguyen16@gmail.com?subject=Góp%20ý%20Savina).
 
 Mỗi góp ý đều được đọc.
 
@@ -148,9 +148,9 @@ Xem [CHANGELOG.md](CHANGELOG.md) để biết chi tiết các bản cập nhật
 
 ---
 
-## 📄 License
+### Bản quyền & Điều khoản sử dụng
+**Phần mềm miễn phí (Freeware - Beta)** — Bản quyền thuộc về **Akira Nguyen**. Bạn được tự do tải về và sử dụng miễn phí cho mục đích cá nhân; vui lòng không chỉnh sửa, bẻ khóa hoặc phân phối lại dưới tên gọi khác. Xem chi tiết tại [LICENSE](LICENSE).
 
-[MIT License](LICENSE) — bạn được tự do sử dụng.
 
 ---
 
