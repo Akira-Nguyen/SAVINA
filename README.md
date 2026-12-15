@@ -55,7 +55,7 @@ Không muốn dữ liệu lên server? Savina **local-first**.
 ## 📸 Ảnh chụp màn hình
 
 ### Savina chào bạn — chọn không gian của mình
-![Welcome](assets/TRUST & FAMILY.PNG)
+![Welcome](assets/screenshot-5.PNG)
 
 ### Dashboard tổng quan — nhìn tiền như bản đồ
 ![Dashboard](assets/screenshot-1.PNG)
