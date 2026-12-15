@@ -12,7 +12,7 @@
 
 ## 📦 Tải bản mới nhất
 
-[⬇️ Tải Savina (bản mới nhất)](https://github.com/akira/savina-store/releases/latest)
+[⬇️ Tải Savina (bản mới nhất)](https://github.com/Akira-Nguyen/SAVINA/releases)
 
 **Cách dùng (không cần cài đặt):**
 1. Tải file ZIP
