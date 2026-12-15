@@ -135,7 +135,7 @@ Savina không chỉ là cuốn sổ ghi chép — mà là cuốn sổ **hỗ tr�
 ---
 
 ### Góp ý & Báo lỗi
-Savina vẫn đang lớn lên mỗi ngày. Nếu gặp chỗ nào chưa ổn hoặc có ý tưởng mới, bạn hãy [gửi email qua Gmail cho mình](https://google.com) (hoặc copy địa chỉ: `email-cua-ban@gmail.com`).
+Savina vẫn đang lớn lên mỗi ngày. Nếu gặp chỗ nào chưa ổn hoặc có ý tưởng mới, bạn hãy [gửi email qua Gmail cho mình](https://google.com) (hoặc copy địa chỉ: `akiranguyen16@gmail.com`).
 
 
 Mỗi góp ý đều được đọc.
