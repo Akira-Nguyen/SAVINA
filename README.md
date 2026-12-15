@@ -48,11 +48,11 @@ Không muốn dữ liệu lên server? Savina local-first.
 
 ## 📸 Ảnh chụp màn hình
 
-![Dashboard](assets/screenshot-1.png)
-![Kim tự tháp](assets/screenshot-3.png)
-![Chatbot](assets/screenshot-2.png)
-![Transaction](assets/screenshot-4.png)
-![TRUST & FAMILY](assets/screenshot-5.png)
+![Dashboard](assets/screenshot-1.PNG)
+![Kim tự tháp](assets/screenshot-3.PNG)
+![Chatbot](assets/screenshot-2.PNG)
+![Transaction](assets/screenshot-4.PNG)
+![TRUST & FAMILY](assets/screenshot-5.PNG)
 ---
 
 ## 🤝 Một sản phẩm của cộng đồng
