@@ -75,7 +75,7 @@ Không muốn dữ liệu lên server? Savina **local-first**.
 
 ## 🤝 Một sản phẩm của cộng đồng
 
-- ✅ **Miễn phí trọn đời** — không quảng cáo, không thu phí ẩn
+- ✅ **Miễn phí** — không thu phí ẩn
 - ✅ **Không bán dữ liệu** — dữ liệu nằm trên máy bạn, không gửi đi đâu
 - ✅ **Phi lợi nhuận** — một người làm ra, thuộc về tất cả những ai đang dùng nó
 
